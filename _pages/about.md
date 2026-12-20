@@ -44,6 +44,7 @@ My research centers on **low-level vision** — image & video super-resolution, 
 
 | Date | Update |
 |---|---|
+| **Dec 2026** | 🎉 [**FalOTS**](https://arxiv.org/abs/2612.12503) accepted at **ICLR 2027** |
 | **2026** | 🎉 [**EnComp**](https://arxiv.org/abs/2603.09222) accepted at **AACL 2026 (Main, Oral)** |
 | **Jun 2026** | 🎉 **FreqOrtho-SR** and **MedCAGD** accepted at **ECCV 2026** |
 | **May 2026** | 🎉 **Efficient Encoder-Only Context Compression** accepted at **ICML 2026 Workshop** |
@@ -65,6 +66,14 @@ My research centers on **low-level vision** — image & video super-resolution, 
 <div class="home-section__scroll" tabindex="0" role="region" aria-label="Selected publications list" markdown="1">
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=peeXHDYAAAAJ&hl=en) · [Semantic Scholar](https://www.semanticscholar.org/author/Dinh-Phu-Tran/2312396668) · [all publications](/publications/). <u>Underlined</u> = me; \* denotes equal contribution.
+
+---
+
+**FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance**<br>
+<u>Dinh Phu Tran</u>, Seon Kwon Kim, Thao Do, Dam Hoang Phuong, Minh Son Hoang, Saad Wazir, Seungmin Yang, Daeyoung Kim<br>
+Accepted at **ICLR 2027**<br>
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-blue?style=flat-square)
+[[arXiv](https://arxiv.org/abs/2612.12503)]
 
 ---
 
