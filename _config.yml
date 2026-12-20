@@ -19,7 +19,7 @@ repository               : "academicpages/academicpages.github.io"
 
 # Current CV; the update date also refreshes cached PDF links.
 cv_pdf                   : "/files/Phu_s_CV_2026.pdf"
-cv_updated               : "2026-10-29"
+cv_updated               : "2026-12-20"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
