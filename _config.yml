@@ -17,8 +17,9 @@ url                      : https://phutran1005.github.io # the base hostname & p
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
 
-# Current CV; the update date also refreshes cached PDF links.
+# Current CV. Use the first 12 characters of the PDF's SHA-256 hash to refresh cached links.
 cv_pdf                   : "/files/Phu_s_CV_2026.pdf"
+cv_pdf_version           : "cb6b1fbf4e1f"
 cv_updated               : "2026-12-20"
 
 # Site Author - The following control what appear as part of the author content on the side bar.

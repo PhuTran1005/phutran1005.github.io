@@ -9,7 +9,7 @@ redirect_from:
   - /resume-json
 ---
 
-{% capture cv_url %}{{ site.cv_pdf | relative_url }}?v={{ site.cv_updated | remove: '-' }}{% endcapture %}
+{% capture cv_url %}{{ site.cv_pdf | relative_url }}?v={{ site.cv_pdf_version }}{% endcapture %}
 
 My full, up-to-date curriculum vitae is available as a PDF:
 

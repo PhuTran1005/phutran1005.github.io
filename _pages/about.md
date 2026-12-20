@@ -18,7 +18,7 @@ I am a Ph.D. student in Computer Science at the [Korea Advanced Institute of Sci
 My research centers on **low-level vision** — image & video super-resolution, restoration, and enhancement — and **efficient multimodal learning** — audio-visual understanding and reasoning. I build systems that see, restore, and understand visual content at scale.
 
 <p class="home-contact">
-  <a href="{{ site.cv_pdf | relative_url }}?v={{ site.cv_updated | remove: '-' }}"><strong>Curriculum Vitae (PDF)</strong></a>
+  <a href="{{ site.cv_pdf | relative_url }}?v={{ site.cv_pdf_version }}"><strong>Curriculum Vitae (PDF)</strong></a>
   <a href="mailto:phutx2000@kaist.ac.kr">phutx2000@kaist.ac.kr</a>
   <a href="mailto:phutx2000@gmail.com">phutx2000@gmail.com</a>
 </p>
